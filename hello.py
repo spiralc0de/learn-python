@@ -1,3 +1,4 @@
+"""
 # Casting concept
 num = 3
 num = int(num)
@@ -75,3 +76,46 @@ print(r)
 
 import random
 print(random.randrange(-2, 14))
+"""
+
+print('###############################################')
+
+# a = """
+# this is a multi-line string
+# really, it is a string
+# """
+# print(a)
+# 
+# b = '''
+# this is also a multi-line string
+# with single quotes
+# '''
+# print(b)
+# 
+# # loop strings (arrays of chars)
+# c = "hello"
+# print(c[2])
+# print(c)
+# for i in c:
+#     return(i)
+# 
+# # str length
+# print('length of c:', len(c))
+
+# check str
+x = "hello world"
+print('hi in x:', 'hi' in x)
+
+t = str(4+5+10)
+m = str(1)
+n = str(2)
+if m in t:
+    print('m=1 in t:', bool(m))
+if n not in t:
+    print('n=2 not in t:', bool(n))
+
+x = "greetings"
+i = (x[3:6])
+j = x[:len(x)]
+print("i:", i, "len(i):", len(i))
+print("j:", j, "len(j):", len(j))
