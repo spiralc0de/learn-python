@@ -114,8 +114,23 @@ if m in t:
 if n not in t:
     print('n=2 not in t:', bool(n))
 
+# --------- SLICE ----------------
 x = "greetings"
 i = (x[3:6])
 j = x[:len(x)]
 print("i:", i, "len(i):", len(i))
 print("j:", j, "len(j):", len(j))
+
+# --------- MODIFY ----------------
+
+name = '"Harald Konrad "'
+u = name.upper()
+print(u)
+l = name.lower()
+print(l)
+s = name.strip() # remove whitespace
+print(s)
+r = name.replace('a', 'u')
+print(r)
+
+
